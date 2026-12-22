@@ -6,8 +6,8 @@ import core.core as core
 from core.matching import findBestMatch
 
 client_name = "smartcv-tokon"
-config = configparser.ConfigParser()
-config.read("config.ini")
+config = configparser.ConfigParser(interpolation=None)
+config.read("config.ini", encoding="utf-8")
 previous_states = [None]
 
 # Wall-clock source. VOD harness replaces this with video timestamp.
